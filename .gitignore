@@ -7,3 +7,4 @@ data/
 terraform/.terraform/
 terraform/*.tfstate*
 terraform/crash.log
+ansible/managed/

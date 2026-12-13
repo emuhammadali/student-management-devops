@@ -22,7 +22,7 @@ resource "docker_container" "student_app" {
   }
   env = ["PORT=5000", "DATABASE_PATH=/app/data/students.db", "SECRET_KEY=terraform-local-change-me"]
   volumes {
-    host_path      = "${path.module}/data"
+    host_path      = abspath("${path.module}/data")
     container_path = "/app/data"
   }
 }
