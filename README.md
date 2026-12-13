@@ -149,3 +149,6 @@ Keep screenshots of: (1) branches and commit history, (2) feature merge, (3) suc
 ## Important
 
 This is a starter solution and guide. Replace `YOUR-USERNAME` and `YOUR-REPOSITORY`, understand each tool/configuration, make your own feature change, run the commands on your machine, and capture genuine evidence. Do not claim that a screenshot or remote deployment exists until you have actually produced it. Check your course's collaboration and submission rules before submitting generated or assisted work.
+
+## My implementation
+This repository contains my Student Management System DevOps assignment.
