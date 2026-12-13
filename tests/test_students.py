@@ -17,6 +17,7 @@ def test_add_and_view_student(client):
     response = add_student(client)
     assert response.status_code == 200
     assert b"Ali Khan" in response.data and b"ali@example.com" in response.data
+    assert b"Fall 2026" in response.data
 
 
 def test_update_student(client):
